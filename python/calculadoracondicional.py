@@ -1,39 +1,41 @@
 print("===================================================")
 print("      mi calculdora  ")
 print("===================================================")
-while true:
-print("")
-print ("que operacion quieres realizar??")
-print("1.suma ")
-print("2.resta ")
-print("3.salir ")
-print("---------------------------------------")
+while True
+      print("")
+      print("¿que operacion quieres realiza")
+      print("1.sumar")
+      print("2.resta")
+      print("3.salir")
+      print("=====================0=========================")
 
-opcion=input ("elige tu opcion")
+      opicion=input("elige una opcion")
 
-1f opcion == "1"
-num1 = input("ingresa el primer numero ")
-num1 = int ("num1")
-num2 = input ("ingresa al segundo nuero")
-num2 = int  ("num2 ")
-print ("el resultado de la suma es" , num1+num2)
+ 
+      1f opcion == "1"
+      num1 = input("ingresa el primer numero ")
+      num1 = int ("num1")
+      num2 = input("ingresa a tu segundo numero")
+      num2 = input("num2")
 
-elif opcion == "2"
-num1 = input("ingresa al primer numero")
-num1 = int ("num1")
-num2 = input("ingresa al segundo numero")
-num2 = int  ("num2")
-print (" el resultado de la resta es " ,num1-num2)
+      elif opcion =="2"
+      
+      num1 = input("ingresa al primer numero")
+      num1 = int("num1")
+      num2 = input("ingresa al segundo numero")
+      num2 = int("num2")
+      print ("el resultado de la resta es num1-num2")
 
-elif opcion == "3"
-print ("¡gracias por usar la calculadora!")
-break
+      elif opcion == "3"
 
-else:
-  print("opcion incorreta . intenta de nuevo.")
+      print("gracas por usar la computadora")
+      break
 
-#aqui podemos agregar mas operaciones , como multiplicacion y division.
+     else:
+          print("opcion incorreta intenta nuevamente")
 
-print("=============================")
-print (" hasta pronto ")
-print("=============================")
+      #AQUI PODEMOS AGREGAR MAS OPERACIONES , COMO MULTIPLICACION Y DIVISION
+
+      print("=====================")
+      print("    hasta pronto")
+      print("======?==============")
